@@ -13,3 +13,5 @@ Week 1 task: Base SCADA/HMI layout, navigation frame, and `Screen Window` struct
 
 ## Next Steps
 - Add layout diagram/screenshots and set up project and network settings in the engineering environment.
+
+<img width="935" height="787" alt="image" src="https://github.com/user-attachments/assets/42879f11-3533-47c3-a9ca-8636af3c7de2" />
